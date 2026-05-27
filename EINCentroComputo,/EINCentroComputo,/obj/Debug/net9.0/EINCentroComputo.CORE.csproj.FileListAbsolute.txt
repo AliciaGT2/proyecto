@@ -1,0 +1,12 @@
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\bin\Debug\net9.0\EINCentroComputo.CORE.deps.json
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\bin\Debug\net9.0\EINCentroComputo.CORE.dll
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\bin\Debug\net9.0\EINCentroComputo.CORE.pdb
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.AssemblyInfoInputs.cache
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.AssemblyInfo.cs
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.csproj.CoreCompileInputs.cache
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.sourcelink.json
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.dll
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\refint\EINCentroComputo.CORE.dll
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\EINCentroComputo.CORE.pdb
+C:\Users\Salva\source\repos\EINCentroComputo,\EINCentroComputo,\obj\Debug\net9.0\ref\EINCentroComputo.CORE.dll
